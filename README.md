@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Shou-Lu/Terminal-Shell/main/logo.png" width="112" height="112" alt="Terminal Shell logo" />
+<img src="https://raw.githubusercontent.com/shou-lu/Terminal-Shell/main/logo.png" width="112" height="112" alt="Terminal Shell logo" />
 
 # Terminal Shell终端
 
@@ -30,7 +30,7 @@ Terminal Shell终端是 AstrBot 的插件可视化视图：在 WebUI 里以浏�
 并通过模糊度和遮罩滑杆控制可读性；图片、终端列表、输入、输出、文件内容和设备状态全部走应用层加密，
 即使 AstrBot 部署在普通 HTTP 局域网地址上也能保持端到端密文传输。
 
-> 背景配色和深色网格风格参考 [SaveBili](https://github.com/SATA-F5/SaveBili)（AGPL-3.0）。
+> 背景配色和深色网格风格参考 [SaveBili](https://github.com/shou-lu/SaveBili)（AGPL-3.0）。
 >
 > 这是一个拥有 Shell 执行权限的高权限工具，请务必阅读[安全须知](#安全须知)后再部署。
 
@@ -60,7 +60,7 @@ Terminal Shell终端是 AstrBot 的插件可视化视图：在 WebUI 里以浏�
 
 ```bash
 cd AstrBot/data/plugins
-git clone https://github.com/Shou-Lu/Terminal-Shell.git astrbot_plugin_terminal_shell
+git clone https://github.com/shou-lu/Terminal-Shell.git astrbot_plugin_terminal_shell
 ```
 
 然后在 WebUI 的插件页点击插件卡片的「重载插件」。首次加载会自动安装 `requirements.txt` 中的依赖：
@@ -399,7 +399,7 @@ astrbot_plugin_terminal_shell/
 
 ## License
 
-[GNU Affero General Public License v3.0](./LICENSE) © 2026 Shou-Lu
+[GNU Affero General Public License v3.0](./LICENSE) © 2026 守禄
 
 本项目整体以 AGPL-3.0 授权。`views/terminal/vendor/` 下的 xterm.js 与 Noble 组件仍按其各自的 MIT
 许可证授权，相关许可证文本已一并保留。
